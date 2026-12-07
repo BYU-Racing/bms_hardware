@@ -1510,16 +1510,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 116.84) (xy 57.15 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f0c80fd-1c03-4b93-ae6c-1d0a4d7d812d")
-	)
-	(wire
-		(pts
 			(xy 170.18 92.71) (xy 179.07 92.71)
 		)
 		(stroke
@@ -5042,84 +5032,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 57.15 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e236b017-b41e-4c8e-a5cb-e97819382c22")
-		(property "Reference" "#PWR0503"
-			(at 57.15 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 57.15 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2d8903d3-f4cf-43e1-8c1c-7873478a2942")
-		)
-		(instances
-			(project "bms_master_pcb2"
-				(path "/0a27bee4-f141-44d7-ad0a-0c451f923c0b/9e1f8778-8b2e-4e89-844e-6bf554e28b40"
-					(reference "#PWR0503")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 91.44 58.42 90)
 		(unit 1)
 		(body_style 1)
@@ -5565,16 +5477,6 @@
 		(pin "12V" input
 			(at 44.45 107.95 180)
 			(uuid "477c6406-08ad-478e-a1fb-e48e4c755491")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "GND" input
-			(at 57.15 114.3 270)
-			(uuid "8b5ba903-c21f-47f2-8476-737c33b95b24")
 			(effects
 				(font
 					(size 1.27 1.27)
